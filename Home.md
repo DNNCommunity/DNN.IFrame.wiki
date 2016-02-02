@@ -64,5 +64,5 @@ Note: This option is not available when the _Auto Height_ option is checked.
 
 ## Parameters
 
-(to be added to the documentation)
+(to be added to the documentation but works pretty much like in former versions)
 
